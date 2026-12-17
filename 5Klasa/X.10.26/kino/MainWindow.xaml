@@ -1,0 +1,92 @@
+﻿<Window x:Class="kino.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:kino"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="350" Width="600">
+    <Grid Background="#ECEFF1">
+        <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="15*"/>
+            <RowDefinition Height="4*"/>
+            <RowDefinition Height="3*"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="6*"/>
+                <ColumnDefinition Width="3*"/>
+                <ColumnDefinition Width="11*"/>
+            </Grid.ColumnDefinitions>
+
+            <GroupBox Header="Seans" Grid.Row="0" Grid.Column="0">
+                <StackPanel Orientation="Vertical" HorizontalAlignment="Center">
+                    <ComboBox Name="seanse" Width="120" Margin="10">
+                        <ComboBoxItem Content="Zemsta kompilatora"/>
+                        <ComboBoxItem Content="Null Pointer Exception"/>
+                        <ComboBoxItem Content="Ostatni commit"/>
+                    </ComboBox>
+                    <Image Source="/zemsta.png" Height="80" Width="100"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,35,0,0">
+                        <RadioButton Content="12:00"/>
+                        <RadioButton Content="18:00"/>
+                        <RadioButton Content="22:00"/>
+                    </StackPanel>
+                </StackPanel>
+            </GroupBox>
+
+            <StackPanel Grid.Row="0" Grid.Column="1" VerticalAlignment="Center" HorizontalAlignment="Center">
+                <Label Content="EKRAN" FontSize="16" FontWeight="Bold" HorizontalAlignment="Center"/>
+            </StackPanel>
+
+            <GroupBox Header="Loża" Grid.Row="0" Grid.Column="2">
+                <Grid>
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="4*"/>
+                        <RowDefinition Height="4*"/>
+                        <RowDefinition Height="2*"/>
+                    </Grid.RowDefinitions>
+
+                    <Button Grid.Row="0" Grid.Column="0" Background="LightGray" Margin="10" Content="1"/>
+                    <Button Grid.Row="0" Grid.Column="1" Background="LightGray" Margin="10" Content="2"/>
+                    <Button Grid.Row="0" Grid.Column="2" Background="LightGray" Margin="10" Content="3"/>
+                    <Button Grid.Row="1" Grid.Column="0" Background="LightGray" Margin="10" Content="4"/>
+                    <Button Grid.Row="1" Grid.Column="1" Background="LightGray" Margin="10" Content="5"/>
+                    <Button Grid.Row="1" Grid.Column="2" Background="LightGray" Margin="10" Content="6"/>
+
+                    <StackPanel Orientation="Horizontal" Grid.Row="2" Grid.Column="0" VerticalAlignment="Center">
+                        <Rectangle Fill="LightGray" Stroke="Black" Margin="5" Height="20" Width="20"/>
+                        <Label Content="wolne"/>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" Grid.Row="2" Grid.Column="1" VerticalAlignment="Center">
+                        <Rectangle Fill="LightGray" Stroke="Black" Margin="5" Height="20" Width="20"/>
+                        <Label Content="wybrane"/>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" Grid.Row="2" Grid.Column="2" VerticalAlignment="Center">
+                        <Rectangle Fill="LightGray" Stroke="Black" Margin="5" Height="20" Width="20"/>
+                        <Label Content="zajete"/>
+                    </StackPanel>
+                </Grid>
+            </GroupBox>
+
+            <GroupBox Header="Klient" Grid.Row="1" Grid.Column="0" Grid.ColumnSpan="3">
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Center">
+                    <Label Content="Imie:" VerticalAlignment="Center"/>
+                    <TextBox Width="160" Height="20"/>
+                    <Label Content="E-mail:" VerticalAlignment="Center"/>
+                    <TextBox Width="160" Height="20"/>
+                    <Button Content="Rezerwuj" Height="25" Width="100" Margin="20,0,0,0"/>
+                </StackPanel>
+            </GroupBox>
+
+            <TextBlock Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="3" Text="Wybrano: 0 | Rabat: 20% | Do zapłaty: 0 zł" VerticalAlignment="Center" Margin="20,0,20,0"/>
+        </Grid>
+    </Grid>
+</Window>

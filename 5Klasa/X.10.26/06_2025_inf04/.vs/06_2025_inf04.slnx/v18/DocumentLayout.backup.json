@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Meleko\\Nextcloud7\\Wewnetrzny\\Szkola\\Repos\\Projektowanie-aplikacji-desktopowych\\5Klasa\\X.10.26\\06_2025_inf04\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EA842825-C772-498E-85DE-5C39ED2BAD4C}|06_2025_inf04.csproj|c:\\users\\meleko\\nextcloud7\\wewnetrzny\\szkola\\repos\\projektowanie-aplikacji-desktopowych\\5klasa\\x.10.26\\06_2025_inf04\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EA842825-C772-498E-85DE-5C39ED2BAD4C}|06_2025_inf04.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA842825-C772-498E-85DE-5C39ED2BAD4C}|06_2025_inf04.csproj|c:\\users\\meleko\\nextcloud7\\wewnetrzny\\szkola\\repos\\projektowanie-aplikacji-desktopowych\\5klasa\\x.10.26\\06_2025_inf04\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA842825-C772-498E-85DE-5C39ED2BAD4C}|06_2025_inf04.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Meleko\\Nextcloud7\\Wewnetrzny\\Szkola\\Repos\\Projektowanie-aplikacji-desktopowych\\5Klasa\\X.10.26\\06_2025_inf04\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Meleko\\Nextcloud7\\Wewnetrzny\\Szkola\\Repos\\Projektowanie-aplikacji-desktopowych\\5Klasa\\X.10.26\\06_2025_inf04\\MainWindow.xaml*",
+              "RelativeToolTip": "MainWindow.xaml*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-19T06:50:17.844Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Meleko\\Nextcloud7\\Wewnetrzny\\Szkola\\Repos\\Projektowanie-aplikacji-desktopowych\\5Klasa\\X.10.26\\06_2025_inf04\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Meleko\\Nextcloud7\\Wewnetrzny\\Szkola\\Repos\\Projektowanie-aplikacji-desktopowych\\5Klasa\\X.10.26\\06_2025_inf04\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-19T06:50:14.931Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

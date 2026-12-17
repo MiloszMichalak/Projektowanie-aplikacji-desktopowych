@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Meleko\\Nextcloud7\\Wewnetrzny\\Szkola\\Repos\\Projektowanie-aplikacji-desktopowych\\5Klasa\\X.12.26\\ZapisywanieDoPliku\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D128580-6BFF-4009-AE55-FF8742E94192}|ZapisywanieDoPliku.csproj|c:\\users\\meleko\\nextcloud7\\wewnetrzny\\szkola\\repos\\projektowanie-aplikacji-desktopowych\\5klasa\\x.12.26\\zapisywaniedopliku\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D128580-6BFF-4009-AE55-FF8742E94192}|ZapisywanieDoPliku.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3D128580-6BFF-4009-AE55-FF8742E94192}|ZapisywanieDoPliku.csproj|c:\\users\\meleko\\nextcloud7\\wewnetrzny\\szkola\\repos\\projektowanie-aplikacji-desktopowych\\5klasa\\x.12.26\\zapisywaniedopliku\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{3D128580-6BFF-4009-AE55-FF8742E94192}|ZapisywanieDoPliku.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Meleko\\Nextcloud7\\Wewnetrzny\\Szkola\\Repos\\Projektowanie-aplikacji-desktopowych\\5Klasa\\X.12.26\\ZapisywanieDoPliku\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Meleko\\Nextcloud7\\Wewnetrzny\\Szkola\\Repos\\Projektowanie-aplikacji-desktopowych\\5Klasa\\X.12.26\\ZapisywanieDoPliku\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-14T07:31:56.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Meleko\\Nextcloud7\\Wewnetrzny\\Szkola\\Repos\\Projektowanie-aplikacji-desktopowych\\5Klasa\\X.12.26\\ZapisywanieDoPliku\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Meleko\\Nextcloud7\\Wewnetrzny\\Szkola\\Repos\\Projektowanie-aplikacji-desktopowych\\5Klasa\\X.12.26\\ZapisywanieDoPliku\\MainWindow.xaml.cs*",
+              "RelativeToolTip": "MainWindow.xaml.cs*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T07:31:53.102Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
